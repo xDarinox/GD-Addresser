@@ -11,6 +11,12 @@
 	"version": "v1.0.0",
 	"developer": "xDarinox",
 	"description": "The mod displays all game offsets and addresses",
+	"tags": ["utility", "interface"],
+	"links": {
+		"homepage": "https://xdarinox.dev",
+		"source": "https://github.com/xDarinox/GD-Addresser",
+        "community": "https://discord.gg/a2NpDUYpaS"
+	},
 	"resources": {
 		"sprites": [
 			"resources/*.png"
