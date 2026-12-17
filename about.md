@@ -1,6 +1,6 @@
 # GD Addresser
 
-![GD Addresser Preview](https://githubusercontent.com)
+![GD Addresser Preview](https://raw.githubusercontent.com/xDarinox/GD-Addresser/refs/heads/main/images/preview.png)
 
 An in-game memory address and offset lookup utility for **Geometry Dash** built with Geode.
 
