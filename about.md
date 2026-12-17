@@ -13,3 +13,7 @@ An in-game memory address and offset lookup utility for **Geometry Dash** built 
 1. Open the **GD Addresser** popup from the `MenuLayer` or via keybind `F10`.
 2. Select a class from the left list (use the search bar to filter by name).
 3. Switch between **Members** and **Functions**, filter entries, and click **COPY** next to any item to copy its address.
+
+## Credits
+- [Geode SDK](https://github.com/geode-sdk) for loader
+- [RobTop](https://www.youtube.com/@RobTopGames) for game
