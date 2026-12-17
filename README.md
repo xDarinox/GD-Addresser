@@ -22,7 +22,6 @@
 </div>
 <br>
 
-## Preview
 <img src="images/preview.png" alt="Tabbed Style">
 
 ## How to install
