@@ -1,0 +1,19 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "xdarinox.gd-addresser",
+	"name": "GD Addresser",
+	"version": "v1.0.0",
+	"developer": "xDarinox",
+	"description": "The mod displays all game offsets and addresses",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	}
+}
